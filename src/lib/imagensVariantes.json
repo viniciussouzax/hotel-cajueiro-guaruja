@@ -78,15 +78,6 @@
       960
     ]
   },
-  "/images/praia-do-tombo-mar-guaruja.webp": {
-    "w": 1920,
-    "variantes": [
-      320,
-      480,
-      960,
-      1440
-    ]
-  },
   "/images/praia-do-tombo-vista-do-alto-guaruja.jpg": {
     "w": 1200,
     "variantes": [
@@ -96,7 +87,7 @@
     ]
   },
   "/images/suite-casal-hotel-cajueiro-guaruja.jpg": {
-    "w": 1024,
+    "w": 1400,
     "variantes": [
       320,
       480,
@@ -104,23 +95,21 @@
     ]
   },
   "/images/suite-com-varanda-hotel-cajueiro-guaruja.jpg": {
-    "w": 1024,
+    "w": 960,
     "variantes": [
       320,
-      480,
-      960
+      480
     ]
   },
   "/images/suite-dupla-com-varanda-hotel-cajueiro-guaruja.jpg": {
-    "w": 1024,
+    "w": 960,
     "variantes": [
       320,
-      480,
-      960
+      480
     ]
   },
   "/images/suite-dupla-hotel-cajueiro-guaruja.jpg": {
-    "w": 1024,
+    "w": 1400,
     "variantes": [
       320,
       480,
