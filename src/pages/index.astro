@@ -16,9 +16,11 @@ const home = readData('home.json', {}) as any;
 
 const hero = home.hero || {};
 const heroImage = hero.image || '';
-// Variante de 960px da mesma foto, para telas de ate 768px. Se o arquivo nao
-// existir, cai no cheio e nada quebra.
-const heroImageMobile = heroImage.replace(/(\.\w+)$/, '-960$1');
+// Variante de 960px (sempre .webp) para telas de ate 768px. So usa se o script de
+// variantes gerou o arquivo; senao fica o cheio.
+const heroImageMobile = (variantesImagens as Record<string, { variantes: number[] }>)[heroImage]?.variantes.includes(960)
+  ? heroImage.replace(/\.\w+$/, '-960.webp')
+  : heroImage;
 // 1440px para telas de 769 a 1440px (o cheio, 1920px, tinha ~120 KB sobrando no desktop).
 // So usa se o script de variantes gerou o arquivo; senao fica o cheio.
 const heroImageDesk = (variantesImagens as Record<string, { variantes: number[] }>)[heroImage]?.variantes.includes(1440)
